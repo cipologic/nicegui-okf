@@ -2,7 +2,7 @@
 type: reference
 title: "元素参考：覆盖与反馈"
 description: "dialog、menu、popup、context_menu、tooltip、notification 等。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [element, overlay, feedback]
 timestamp: 2026-12-22T00:00:00Z
 ---

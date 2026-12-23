@@ -2,7 +2,7 @@
 type: reference
 title: "元素参考：布局与结构"
 description: "row、column、grid、card、drawer、button_group 等。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [element, layout]
 timestamp: 2026-12-22T00:00:00Z
 ---

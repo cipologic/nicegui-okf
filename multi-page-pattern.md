@@ -2,7 +2,7 @@
 type: pattern
 title: "多页面应用模式"
 description: "main.py 与 pages/ 模块的注册与导航模式。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [patterns, multi-page]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: reference
 title: "元素参考：高级 / 专用"
 description: "scene、leaflet、interactive_image、joystick、keyboard、xterm 等。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [element, advanced]
 timestamp: 2026-12-22T00:00:00Z
 ---

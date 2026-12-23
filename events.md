@@ -2,7 +2,7 @@
 type: reference
 title: "事件"
 description: "构造器回调、.on() 通用事件、节流与客户端事件。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [events, handlers]
 timestamp: 2026-12-22T00:00:00Z
 ---

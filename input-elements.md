@@ -2,7 +2,7 @@
 type: reference
 title: "输入元素"
 description: "input、number、select、checkbox、slider 等输入元素用法。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [input, api]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: reference
 title: "阻塞代码（run.io_bound / run.cpu_bound）"
 description: "包装阻塞 I/O 与重 CPU 工作，避免冻结事件循环。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [async, blocking, io-bound, cpu-bound]
 timestamp: 2026-12-22T00:00:00Z
 ---

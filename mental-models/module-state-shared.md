@@ -2,7 +2,7 @@
 type: concept
 title: "模块级状态在所有用户间共享"
 description: "NiceGUI 是单一 Python 进程；模块级变量在所有浏览器标签和用户间共享。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, state, multi-user]
 timestamp: 2026-12-22T00:00:00Z
 ---

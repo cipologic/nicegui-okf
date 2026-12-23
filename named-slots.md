@@ -2,7 +2,7 @@
 type: reference
 title: "命名槽"
 description: "复杂元素（table、drawer 等）有命名槽用于注入自定义内容。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [slots, table]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: concept
 title: "NiceGUI 中的异步：事件循环是共享的"
 description: "单一 asyncio 事件循环；阻塞会冻结整个应用。使用 run.io_bound / run.cpu_bound。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, async, event-loop]
 timestamp: 2026-12-22T00:00:00Z
 ---

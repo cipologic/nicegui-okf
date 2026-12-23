@@ -2,7 +2,7 @@
 type: reference
 title: "可刷新 UI"
 description: "@ui.refreshable 按需重建 UI 区块；ui.state 用于局部状态。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [refreshable, state]
 timestamp: 2026-12-22T00:00:00Z
 ---

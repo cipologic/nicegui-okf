@@ -2,7 +2,7 @@
 type: reference
 title: "全局应用与生命周期"
 description: "启动/关闭钩子、自定义 FastAPI 路由、中间件与 ui.run 标志。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [lifecycle, app, ui.run]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: reference
 title: "布局元素（上下文管理器）"
 description: "row、column、card、grid 等布局元素与页面结构元素。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [layout, context-manager]
 timestamp: 2026-12-22T00:00:00Z
 ---

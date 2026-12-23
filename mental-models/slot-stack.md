@@ -2,7 +2,7 @@
 type: concept
 title: "槽栈——为什么上下文管理器会自动放置元素"
 description: "with element: 将元素的默认槽压入栈；块内创建的元素自动成为其子元素。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, layout, context-manager]
 timestamp: 2026-12-22T00:00:00Z
 ---

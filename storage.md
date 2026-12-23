@@ -2,7 +2,7 @@
 type: reference
 title: "存储"
 description: "app.storage.user / general / client / tab / browser 的用法。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [storage, persistence]
 timestamp: 2026-12-22T00:00:00Z
 ---

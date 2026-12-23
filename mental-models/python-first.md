@@ -2,7 +2,7 @@
 type: concept
 title: "为什么 Python 优先是硬性规则，而非仅仅风格"
 description: "直接操作 DOM 会使 Python 模型与客户端 DOM 不同步，后续更新会覆盖 JS 改动。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, python-first, javascript]
 timestamp: 2026-12-22T00:00:00Z
 ---

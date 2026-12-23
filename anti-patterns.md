@@ -2,7 +2,7 @@
 type: rule
 title: "要避免的反模式"
 description: "常见错误做法与正确替代方案的对比。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [anti-patterns, best-practices]
 timestamp: 2026-12-22T00:00:00Z
 ---

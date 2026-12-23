@@ -2,7 +2,7 @@
 type: reference
 title: "绑定系统"
 description: "将元素属性响应式绑定到 Python 对象；变更自动传播。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [binding, reactivity]
 timestamp: 2026-12-22T00:00:00Z
 ---

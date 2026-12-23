@@ -2,7 +2,7 @@
 type: reference
 title: "通知与反馈"
 description: "ui.notify 与持久通知对象。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [notification, feedback]
 timestamp: 2026-12-22T00:00:00Z
 ---

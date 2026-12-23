@@ -2,7 +2,7 @@
 type: guideline
 title: "编码标准"
 description: "遵循 NiceGUI 项目约定的 Python 风格、异步规则与链式调用格式。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [coding-standards, conventions, python-style]
 timestamp: 2026-12-22T00:00:00Z
 ---

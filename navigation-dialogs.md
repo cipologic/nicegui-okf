@@ -2,7 +2,7 @@
 type: reference
 title: "导航与对话框"
 description: "tabs、dialog、popup、menu、stepper、carousel、pagination。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [navigation, dialog, overlay]
 timestamp: 2026-12-22T00:00:00Z
 ---

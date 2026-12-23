@@ -2,7 +2,7 @@
 type: reference
 title: "页面与路由"
 description: "@ui.page 定义每用户私有页面，支持路径参数与响应超时。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [page, routing, navigation]
 timestamp: 2026-12-22T00:00:00Z
 ---

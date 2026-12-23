@@ -2,7 +2,7 @@
 type: reference
 title: "元素参考：文本与媒体"
 description: "label、markdown、html、code、codemirror、image、icon 等。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [element, text, media]
 timestamp: 2026-12-22T00:00:00Z
 ---

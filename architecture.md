@@ -18,4 +18,4 @@ timestamp: 2026-12-22T00:00:00Z
 ### 相关
 - [黄金法则：Python 优先](golden-rule.md)
 - [Outbox 机制](mental-models/outbox.md)
-
+- [spakit 框架架构](spakit/spa-architecture.md)

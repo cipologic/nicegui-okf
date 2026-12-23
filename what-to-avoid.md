@@ -2,7 +2,7 @@
 type: rule
 title: "要避免的事项（汇总）"
 description: "NiceGUI 开发中应避免的做法清单。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [anti-patterns, best-practices, summary]
 timestamp: 2026-12-22T00:00:00Z
 ---

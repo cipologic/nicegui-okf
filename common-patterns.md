@@ -2,7 +2,7 @@
 type: pattern
 title: "常见模式"
 description: "动态列表、带验证的响应式表单、异步数据加载、卡片网格、绑定滑块。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [patterns, examples]
 timestamp: 2026-12-22T00:00:00Z
 ---

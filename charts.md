@@ -2,7 +2,7 @@
 type: reference
 title: "图表与可视化"
 description: "ECharts、Plotly、Matplotlib、line_plot、uPlot 与 3D 场景。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [charts, visualization]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: reference
 title: "JavaScript 互操作"
 description: "仅在没有 Python API 时使用；run_javascript、run_method、JSON 序列化。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [javascript, interop]
 timestamp: 2026-12-22T00:00:00Z
 ---

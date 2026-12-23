@@ -2,7 +2,7 @@
 type: reference
 title: "样式 API"
 description: "classes、style、props 三个正交方法，ui.query 与颜色值。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [styling, api]
 timestamp: 2026-12-22T00:00:00Z
 ---

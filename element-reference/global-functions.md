@@ -2,7 +2,7 @@
 type: reference
 title: "元素参考：全局函数"
 description: "ui.notify、ui.navigate、ui.run_javascript、ui.refreshable 等。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [element, global-functions]
 timestamp: 2026-12-22T00:00:00Z
 ---

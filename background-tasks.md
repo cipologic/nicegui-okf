@@ -2,7 +2,7 @@
 type: reference
 title: "后台任务（异步）"
 description: "使用 background_tasks.create() 而非 asyncio.create_task()。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [async, background-tasks]
 timestamp: 2026-12-22T00:00:00Z
 ---

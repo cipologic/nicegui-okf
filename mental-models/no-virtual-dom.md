@@ -2,7 +2,7 @@
 type: concept
 title: "没有虚拟 DOM——理解\"重建\"的代价"
 description: "NiceGUI 没有虚拟 DOM diff；删除重建元素会丢失焦点、滚动位置和客户端状态。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, dom, refreshable]
 timestamp: 2026-12-22T00:00:00Z
 ---

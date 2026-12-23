@@ -2,7 +2,7 @@
 type: reference
 title: "显示元素"
 description: "label、markdown、code、codemirror、image、icon 等显示元素。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [display, api]
 timestamp: 2026-12-22T00:00:00Z
 ---

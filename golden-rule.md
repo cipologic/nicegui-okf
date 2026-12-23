@@ -2,7 +2,7 @@
 type: rule
 title: "黄金法则——Python 优先"
 description: "除非 NiceGUI 的 Python API 不足，否则绝不使用原始 CSS、Quasar props 或 JavaScript。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [rule, python-first]
 timestamp: 2026-12-22T00:00:00Z
 ---
@@ -29,3 +29,4 @@ timestamp: 2026-12-22T00:00:00Z
 ### 相关
 - [为什么 Python 优先](mental-models/python-first.md)
 - [反模式](anti-patterns.md)
+- [spakit 框架知识包](spakit/index.md)

@@ -2,7 +2,7 @@
 type: concept
 title: "@ui.page 为每位访客创建新 Python 作用域——但每次页面加载仅一次"
 description: "页面构建函数在导航时运行一次，不会因状态变化而重新调用。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, page, routing]
 timestamp: 2026-12-22T00:00:00Z
 ---

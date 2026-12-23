@@ -2,7 +2,7 @@
 type: guideline
 title: "项目结构（推荐）"
 description: "推荐目录布局与关键规则。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [project-structure, conventions]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: reference
 title: "数据展示"
 description: "table、aggrid、tree、json_editor 的用法。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [data, table, aggrid]
 timestamp: 2026-12-22T00:00:00Z
 ---

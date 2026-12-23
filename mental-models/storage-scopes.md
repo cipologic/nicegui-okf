@@ -2,7 +2,7 @@
 type: concept
 title: "为什么用 app.storage.user 而不是全局 dict"
 description: "不同存储的作用域与持久化对比表。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, storage]
 timestamp: 2026-12-22T00:00:00Z
 ---

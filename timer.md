@@ -2,7 +2,7 @@
 type: reference
 title: "定时器"
 description: "ui.timer 重复或一次性回调，支持激活控制与异步回调。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [timer, async]
 timestamp: 2026-12-22T00:00:00Z
 ---

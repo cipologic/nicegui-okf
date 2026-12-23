@@ -2,7 +2,7 @@
 type: reference
 title: "元素标记（测试与查询）"
 description: "用 .mark() 标记元素用于测试，使用 ElementFilter 查询。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [testing, markers]
 timestamp: 2026-12-22T00:00:00Z
 ---

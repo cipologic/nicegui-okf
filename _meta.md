@@ -2,7 +2,7 @@
 type: meta
 title: "NiceGUI OKF 知识包"
 description: "将 https://nicegui.io/llms.txt 汉化并结构化为 OKF 知识包，供 AI agent 确定性检索。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [meta, okf, index]
 timestamp: 2026-12-22T00:00:00Z
 source: "https://nicegui.io/llms.txt"
@@ -81,3 +81,23 @@ source_repo: "https://github.com/zauberzeug/nicegui"
 - [数据与图表](element-reference/data-charts.md)
 - [高级](element-reference/advanced.md)
 - [全局函数](element-reference/global-functions.md)
+
+### spakit 框架（NiceGUI 4.x 应用层扩展）
+- [spakit 知识包入口](spakit/index.md)
+- [框架定位与核心设计思想](spakit/design-philosophy.md)
+- [架构分层与模块职责](spakit/spa-architecture.md)
+- [子页面契约 SubPageBase](spakit/subpage-base.md)
+- [嵌套子页面结构](spakit/nested-subpages.md)
+- [顶栏结构 SPAHeader](spakit/spa-header.md)
+- [底栏结构 SPAFooter](spakit/spa-footer.md)
+- [NiceGUI 4.x 关键约束](spakit/nicegui-constraints.md)
+- [应用装配方法](spakit/assembly.md)
+- [装配阶段常见陷阱](spakit/assembly-pitfalls.md)
+- [子页面与抽屉联动](spakit/subpage-development.md)
+- [异步数据加载](spakit/async-data-loading.md)
+- [定制顶栏、底栏与通知条](spakit/chrome-customization.md)
+- [Header/Footer 与子页面联动机制](spakit/linkage-mechanism.md)
+- [SPA 路由构成、注册与管理](spakit/routing.md)
+- [常见路由错误排查](spakit/routing-pitfalls.md)
+- [主题系统扩展方法](spakit/theme-system.md)
+- [常见问题速查](spakit/faq.md)

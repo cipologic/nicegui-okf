@@ -2,7 +2,7 @@
 type: concept
 title: "绑定系统是推拉结合"
 description: "Push 通过 BindableProperty 同步传播；Pull 通过刷新循环检查普通对象属性。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, binding]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: concept
 title: "Outbox——为什么不需要手动批量更新"
 description: "单次事件处理内的元素变更自动批量发送；不同异步回调的更新分别发送。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, outbox, websocket]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: concept
 title: "为什么 response_timeout 对 @ui.page 很重要"
 description: "页面构建函数默认 3 秒超时；重工作必须通过后台任务异步完成。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [mental-model, page, timeout]
 timestamp: 2026-12-22T00:00:00Z
 ---

@@ -2,7 +2,7 @@
 type: reference
 title: "测试"
 description: "优先使用 User fixture；仅在需要 JS 或真实浏览器渲染时用 Screen fixture。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [testing, user-fixture, screen-fixture]
 timestamp: 2026-12-22T00:00:00Z
 ---

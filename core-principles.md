@@ -2,7 +2,7 @@
 type: guideline
 title: "AI 助手核心原则"
 description: "AI 助手使用 NiceGUI 时应遵循的六条核心原则。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [core-principles, ai-assistants, guidelines]
 timestamp: 2026-12-22T00:00:00Z
 ---

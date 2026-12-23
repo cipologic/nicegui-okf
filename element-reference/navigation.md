@@ -2,7 +2,7 @@
 type: reference
 title: "元素参考：导航"
 description: "tabs、stepper、carousel、pagination、sub_pages。"
-owner: "nicegui-docs"
+owner: "lotusroot"
 tags: [element, navigation]
 timestamp: 2026-12-22T00:00:00Z
 ---
