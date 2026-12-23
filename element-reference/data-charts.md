@@ -24,5 +24,5 @@ timestamp: 2026-12-22T00:00:00Z
 | `ui.uplot(options, data)` | uPlot（快速 canvas 图表） |
 
 ### 相关
-- [数据展示](data-display.md)
-- [图表与可视化](charts.md)
+- [数据展示](../data-display.md)
+- [图表与可视化](../charts.md)

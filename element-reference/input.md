@@ -34,4 +34,4 @@ timestamp: 2026-12-22T00:00:00Z
 | `ui.editor(value)` | WYSIWYG 富文本编辑器 |
 
 ### 相关
-- [输入元素](input-elements.md)
+- [输入元素](../input-elements.md)

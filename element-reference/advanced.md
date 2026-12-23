@@ -27,5 +27,5 @@ timestamp: 2026-12-22T00:00:00Z
 | `ui.query(selector)` | 为任意 DOM 元素设置样式 |
 
 ### 相关
-- [图表与可视化](charts.md)
-- [样式 API](styling.md)
+- [图表与可视化](../charts.md)
+- [样式 API](../styling.md)

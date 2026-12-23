@@ -23,5 +23,5 @@ timestamp: 2026-12-22T00:00:00Z
 | `ui.fab_action(icon)` | FAB 子操作 |
 
 ### 相关
-- [通知与反馈](notifications.md)
-- [导航与对话框](navigation-dialogs.md)
+- [通知与反馈](../notifications.md)
+- [导航与对话框](../navigation-dialogs.md)

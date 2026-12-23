@@ -18,4 +18,4 @@ timestamp: 2026-12-22T00:00:00Z
 | `ui.sub_pages()` | 嵌套子页面路由 |
 
 ### 相关
-- [导航与对话框](navigation-dialogs.md)
+- [导航与对话框](../navigation-dialogs.md)

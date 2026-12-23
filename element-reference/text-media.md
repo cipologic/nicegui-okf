@@ -35,4 +35,4 @@ timestamp: 2026-12-22T00:00:00Z
 | `ui.linear_progress(value)` | 线性进度条 |
 
 ### 相关
-- [显示元素](display-elements.md)
+- [显示元素](../display-elements.md)

@@ -33,5 +33,5 @@ timestamp: 2026-12-22T00:00:00Z
 | `ui.run_with(fastapi_app, ...)` | 将 NiceGUI 挂载到现有 FastAPI 应用内 |
 
 ### 相关
-- [生命周期](lifecycle.md)
-- [JavaScript 互操作](javascript-interop.md)
+- [生命周期](../lifecycle.md)
+- [JavaScript 互操作](../javascript-interop.md)

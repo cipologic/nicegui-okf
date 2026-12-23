@@ -39,4 +39,4 @@ timestamp: 2026-12-22T00:00:00Z
 | `ui.skip_link(text, target=el)` | 键盘"跳到内容"无障碍链接（WCAG 2.4.1） |
 
 ### 相关
-- [布局元素](layout-elements.md)
+- [布局元素](../layout-elements.md)
