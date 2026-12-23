@@ -27,5 +27,5 @@ async def index():
 ```
 
 ### 相关
-- [后台任务](background-tasks.md)
-- [页面与路由](pages-routing.md)
+- [后台任务](../background-tasks.md)
+- [页面与路由](../pages-routing.md)

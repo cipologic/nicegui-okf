@@ -22,5 +22,5 @@ timestamp: 2026-12-22T00:00:00Z
 | 模块级变量 | 整个服务器 | 服务器重启丢失 |
 
 ### 相关
-- [存储](storage.md)
-- [模块级状态共享](mental-models/module-state-shared.md)
+- [存储](../storage.md)
+- [模块级状态共享](module-state-shared.md)

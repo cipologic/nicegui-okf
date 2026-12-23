@@ -28,6 +28,6 @@ def index():
 ```
 
 ### 相关
-- [存储作用域](mental-models/storage-scopes.md)
-- [存储](storage.md)
+- [存储作用域](storage-scopes.md)
+- [存储](../storage.md)
 

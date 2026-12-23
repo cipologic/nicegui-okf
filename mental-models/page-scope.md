@@ -19,5 +19,5 @@ timestamp: 2026-12-22T00:00:00Z
 理解这一点可避免试图"重新运行页面函数"来更新 UI 的错误。
 
 ### 相关
-- [页面与路由](pages-routing.md)
-- [绑定系统](bindings.md)
+- [页面与路由](../pages-routing.md)
+- [绑定系统](../bindings.md)

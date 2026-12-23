@@ -24,45 +24,60 @@ source_repo: "https://github.com/zauberzeug/nicegui"
 - 该文件随 `nicegui` PyPI 包作为 `nicegui/llms.md` 发布，因此与用户安装版本捆绑的副本与其实际拥有的 API 匹配。当前 `main` 请抓取 https://nicegui.io/llms.txt。
 - **抓取文档**：在 https://nicegui.io 上每个页面以 `Accept: text/markdown` 请求时返回 Markdown。常见 AI agent（Claude、ChatGPT、GPTBot、Perplexity、Gemini 等）也通过 User-Agent 检测接收 Markdown，因此多数工具无需解析 HTML 即可读取文档。如需拉取特定函数或实现族的文档，用 `web_fetch` 工具访问语义匹配的页面，例如 `https://nicegui.io/documentation/section_text_elements`、`https://nicegui.io/documentation/label`、`https://nicegui.io/documentation/section_testing`、`https://nicegui.io/documentation/user`，将返回格式化的文档。
 
-## 知识包结构
+## 全部文档索引
 
-```
-nicegui-okf/
-├── _meta.md                      # 本文件
-├── [架构](architecture.md)               # 架构
-├── golden-rule.md                # 黄金法则：Python 优先
-├── coding-standards.md           # 编码标准
-├── what-to-avoid.md              # 要避免的事项
-├── core-principles.md            # AI 助手核心原则
-├── mental-models/                # 心智模型（10 个文件）
-├── styling.md                    # 样式 API
-├── layout-elements.md            # 布局元素
-├── input-elements.md             # 输入元素
-├── display-elements.md           # 显示元素
-├── data-display.md               # 数据展示
-├── charts.md                     # 图表与可视化
-├── navigation-dialogs.md         # 导航与对话框
-├── bindings.md                   # 绑定系统
-├── refreshable.md                # 可刷新 UI
-├── timer.md                      # 定时器
-├── pages-routing.md              # 页面与路由
-├── storage.md                    # 存储
-├── events.md                     # 事件
-├── notifications.md              # 通知与反馈
-├── javascript-interop.md         # JavaScript 互操作
-├── lifecycle.md                  # 全局应用与生命周期
-├── background-tasks.md           # 后台任务
-├── blocking-code.md              # 阻塞代码
-├── named-slots.md                # 命名槽
-├── element-markers.md            # 元素标记
-├── common-patterns.md            # 常见模式
-├── anti-patterns.md              # 反模式
-├── testing.md                    # 测试
-├── project-structure.md          # 项目结构
-├── multi-page-pattern.md         # 多页面应用模式
-└── element-reference/            # 元素参考（8 个文件）
-```
-
-### 相关
+### 核心
 - [架构](architecture.md)
-- [黄金法则](golden-rule.md)
+- [黄金法则：Python 优先](golden-rule.md)
+- [编码标准](coding-standards.md)
+- [要避免的事项](what-to-avoid.md)
+- [AI 助手核心原则](core-principles.md)
+
+### 心智模型
+- [没有虚拟 DOM](mental-models/no-virtual-dom.md)
+- [模块级状态共享](mental-models/module-state-shared.md)
+- [页面作用域](mental-models/page-scope.md)
+- [槽栈](mental-models/slot-stack.md)
+- [绑定推拉机制](mental-models/binding-push-pull.md)
+- [Python 优先](mental-models/python-first.md)
+- [异步事件循环](mental-models/async-event-loop.md)
+- [存储作用域](mental-models/storage-scopes.md)
+- [Outbox 机制](mental-models/outbox.md)
+- [response_timeout](mental-models/response-timeout.md)
+
+### 参考
+- [样式 API](styling.md)
+- [布局元素](layout-elements.md)
+- [输入元素](input-elements.md)
+- [显示元素](display-elements.md)
+- [数据展示](data-display.md)
+- [图表与可视化](charts.md)
+- [导航与对话框](navigation-dialogs.md)
+- [绑定系统](bindings.md)
+- [可刷新 UI](refreshable.md)
+- [定时器](timer.md)
+- [页面与路由](pages-routing.md)
+- [存储](storage.md)
+- [事件](events.md)
+- [通知与反馈](notifications.md)
+- [JavaScript 互操作](javascript-interop.md)
+- [全局应用与生命周期](lifecycle.md)
+- [后台任务](background-tasks.md)
+- [阻塞代码](blocking-code.md)
+- [命名槽](named-slots.md)
+- [元素标记](element-markers.md)
+- [常见模式](common-patterns.md)
+- [反模式](anti-patterns.md)
+- [测试](testing.md)
+- [项目结构](project-structure.md)
+- [多页面应用模式](multi-page-pattern.md)
+
+### 元素参考
+- [文本与媒体](element-reference/text-media.md)
+- [输入](element-reference/input.md)
+- [布局与结构](element-reference/layout-structure.md)
+- [导航](element-reference/navigation.md)
+- [覆盖与反馈](element-reference/overlay-feedback.md)
+- [数据与图表](element-reference/data-charts.md)
+- [高级](element-reference/advanced.md)
+- [全局函数](element-reference/global-functions.md)

@@ -27,5 +27,5 @@ label = ui.label('Count: 0')
 ```
 
 ### 相关
-- [可刷新 UI](refreshable.md)
-- [绑定系统](bindings.md)
+- [可刷新 UI](../refreshable.md)
+- [绑定系统](../bindings.md)

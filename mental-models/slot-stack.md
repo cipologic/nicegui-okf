@@ -26,6 +26,6 @@ with row:
 ```
 
 ### 相关
-- [布局元素](layout-elements.md)
-- [可刷新 UI](refreshable.md)
+- [布局元素](../layout-elements.md)
+- [可刷新 UI](../refreshable.md)
 

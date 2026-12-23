@@ -18,6 +18,6 @@ timestamp: 2026-12-22T00:00:00Z
 仅在 Python API 确实无法实现时（例如读取 `window.innerWidth`）才使用 `ui.run_javascript()`。永远不要用它来设置样式、显示/隐藏或更新内容。
 
 ### 相关
-- [黄金法则：Python 优先](golden-rule.md)
-- [JavaScript 互操作](javascript-interop.md)
+- [黄金法则：Python 优先](../golden-rule.md)
+- [JavaScript 互操作](../javascript-interop.md)
 

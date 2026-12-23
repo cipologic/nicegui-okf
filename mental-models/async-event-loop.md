@@ -19,5 +19,5 @@ NiceGUI 在单一 asyncio 事件循环中运行。每个页面、每个用户、
 - 定时器（`ui.timer()`）是安全的：它们调度回调而不阻塞
 
 ### 相关
-- [阻塞代码](blocking-code.md)
-- [后台任务](background-tasks.md)
+- [阻塞代码](../blocking-code.md)
+- [后台任务](../background-tasks.md)

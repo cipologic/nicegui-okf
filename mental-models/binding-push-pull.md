@@ -22,4 +22,4 @@ NiceGUI 绑定使用两种互补机制：
 - 绑定可作用于任何 Python 对象——不需要特殊基类
 
 ### 相关
-- [绑定系统](bindings.md)
+- [绑定系统](../bindings.md)
