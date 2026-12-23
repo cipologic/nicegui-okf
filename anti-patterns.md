@@ -7,7 +7,9 @@ tags: [anti-patterns, best-practices]
 timestamp: 2026-12-22T00:00:00Z
 ---
 
-# 要避免的反模式
+# 反模式详解
+
+本文件提供**代码级的"错误/正确"完整对照示例**。错误做法的精简汇总清单见[要避免的事项](what-to-avoid.md)，正向写法规则见[编码标准](coding-standards.md)。
 
 ```python
 # 错误：用于样式的原始 JS
@@ -74,3 +76,5 @@ ui.run(port=int(os.environ.get('PORT', 8080)))
 
 ### 相关
 - [黄金法则](golden-rule.md)
+- [要避免的事项](what-to-avoid.md)
+- [编码标准](coding-standards.md)

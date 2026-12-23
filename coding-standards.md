@@ -9,7 +9,7 @@ timestamp: 2026-12-22T00:00:00Z
 
 # 编码标准
 
-这些遵循 NiceGUI 项目约定，适用于基于 NiceGUI 的应用开发：
+本文件只讲**怎么写才对**（正向规则）。错误做法清单见[要避免的事项](what-to-avoid.md)，代码级错误/正确对照见[反模式详解](anti-patterns.md)。
 
 ### Python 风格
 
@@ -21,22 +21,22 @@ timestamp: 2026-12-22T00:00:00Z
 - **`background_tasks.create()`** 而非 `asyncio.create_task()`
 - 捕获可选依赖错误时用 **`ImportError`**（而非 `ModuleNotFoundError`）
 
-### 异步规则
+### 异步写法
 
 ```python
-# 绝不阻塞事件循环
-import time
-time.sleep(5)             # 阻塞一切——在异步上下文中绝不要这样做
-requests.get(url)         # 同步 HTTP——用 httpx2，或 await run.io_bound(requests.get, url)
+# 不要在异步上下文中阻塞事件循环——改用下方替代
+# time.sleep(5)              → await asyncio.sleep(5)
+# requests.get(url)          → 用 httpx2，或 await run.io_bound(requests.get, url)
 
 # 即发即忘的协程始终使用 background_tasks
 from nicegui import background_tasks
 background_tasks.create(my_coroutine(), name='descriptive-name')
 
-# 后台任务中的异常会自动到达 app.on_exception；
-# 传入 context= 以便页面的 ui.on_exception 处理器也能看到（自 3.18 起）
+# 传入 context= 以便页面的 ui.on_exception 处理器也能看到后台异常（自 3.18 起）
 background_tasks.create(do_work(), context=ui.context.client)
 ```
+
+> 阻塞调用的完整替代方案（`run.io_bound` / `run.cpu_bound`）见[阻塞代码](blocking-code.md)；后台任务细节见[后台任务](background-tasks.md)。
 
 ### 链式接口格式
 

@@ -69,5 +69,5 @@ ui.label('Hint').classes('bg-warn-soft')
 ```
 
 ### 相关
-- [黄金法则](golden-rule.md)
+- [反模式](anti-patterns.md)
 - [布局元素](layout-elements.md)

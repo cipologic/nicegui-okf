@@ -16,6 +16,8 @@ timestamp: 2026-12-22T00:00:00Z
 5. **需求优先**：实现前先确认目标，尤其是测试
 6. **从第一性原理思考**：质疑假设；找到问题的真正本质
 
+> 本文件只列原则，不列具体规则。正向写法见[编码标准](coding-standards.md)，错误做法清单见[要避免的事项](what-to-avoid.md)，代码级错误/正确对照见[反模式详解](anti-patterns.md)。
+
 ### 相关
 - [黄金法则：Python 优先](golden-rule.md)
 - [编码标准](coding-standards.md)
